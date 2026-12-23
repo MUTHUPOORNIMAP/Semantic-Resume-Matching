@@ -77,6 +77,25 @@ Resume_Job_Matching/
 ├── README.md
 └── .gitignore
 ```
+## Application Screenshots
+
+### 1. Dashboard
+![Dashboard](screenshots/dashboard.png)
+
+### 2. Resume Analysis
+![Resume Analysis](screenshots/resume analysis.png)
+
+### 3. Requirement Analysis
+![Requirement Analysis](screenshots/requirement_analysis.png)
+
+### 4. Job Description Ranking
+![Job Ranking](screenshots/job_ranking.png)
+
+### 5. Model Comparison
+![Model Comparison](screenshots/model_comparison.png)
+
+### 6. Overall Insights
+![Overall Insights](screenshots/overall_insights.png)
 
 ## 8. Installation and Execution
 
