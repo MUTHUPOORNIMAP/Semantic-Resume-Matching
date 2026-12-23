@@ -83,7 +83,7 @@ Resume_Job_Matching/
 ![Dashboard](screenshots/dashboard.png)
 
 ### 2. Resume Analysis
-![Resume Analysis](screenshots/resume analysis.png)
+![Resume Analysis](screenshots/resume_analysis.png)
 
 ### 3. Requirement Analysis
 ![Requirement Analysis](screenshots/requirement_analysis.png)
