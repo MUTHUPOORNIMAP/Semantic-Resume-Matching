@@ -1,44 +1,44 @@
-# NEXUS AI – Intelligent Resume–Job Description Matching System
+# Enhancing Resume–Job Description Matching Using Transformer-Based Semantic Similarity: A Comparative Study
 
 ## 1. Project Overview
 
-NEXUS AI is an AI-powered resume and job description matching system developed to analyse the relevance of a candidate's resume to different job opportunities.
+This project develops a resume–job description matching system using Natural Language Processing (NLP) and semantic similarity techniques.
 
-The system uses Natural Language Processing (NLP) and semantic similarity techniques to compare resume content with job descriptions. It evaluates three approaches: TF-IDF with Cosine Similarity, Word Embeddings, and Sentence-BERT (SBERT).
+The system analyses resumes and compares them with job descriptions using three approaches:
 
-Unlike basic keyword-matching systems, NEXUS AI also performs requirement-level analysis by identifying individual job requirements and finding relevant supporting evidence within the candidate's resume.
+- TF-IDF with Cosine Similarity
+- Word Embeddings using spaCy
+- Sentence-BERT (SBERT)
 
-## 2. Research Title
+It also performs requirement-level analysis by identifying individual job requirements and finding relevant supporting evidence from the resume.
 
-**Enhancing Resume–Job Description Matching Using Transformer-Based Semantic Similarity: A Comparative Study**
+## 2. Research Objectives
 
-## 3. Objectives
-
-- Develop an intelligent system for resume and job description matching.
-- Compare traditional TF-IDF similarity with word embeddings and transformer-based SBERT.
-- Analyse semantic relevance between candidate resumes and job descriptions.
-- Identify matched, partially matched, weakly matched, and missing job requirements.
+- Develop a system for matching resumes with job descriptions.
+- Compare TF-IDF, Word Embeddings and SBERT approaches.
+- Analyse semantic similarities between resumes and job descriptions.
+- Identify Strong, Moderate, Weak and Missing requirements.
 - Compare one resume against multiple job descriptions.
-- Provide explainable results using resume evidence and visual comparisons.
+- Display matching scores and supporting resume evidence.
 
-## 4. Methodology
+## 3. Methodology
 
-The system follows these major stages:
+The system follows these stages:
 
-1. **Resume Upload and Text Extraction:** Accepts resumes in supported PDF, DOCX, and TXT formats and extracts their textual content.
-2. **Text Preprocessing:** Cleans and prepares resume and job description text for analysis.
-3. **TF-IDF Similarity:** Uses Term Frequency–Inverse Document Frequency and cosine similarity to measure textual similarity.
-4. **Word Embeddings:** Uses spaCy word vectors to represent and compare textual content.
-5. **SBERT Similarity:** Uses the Sentence-BERT model `all-MiniLM-L6-v2` to generate sentence embeddings and calculate semantic similarity.
-6. **Requirement-Level Analysis:** Compares individual job requirements against resume sentences and identifies supporting evidence.
-7. **Multi-Job Comparison:** Evaluates one resume against multiple job descriptions and displays model-wise scores and rankings.
+1. **Resume Upload and Text Extraction:** Accepts PDF, DOCX and TXT resumes and extracts their text.
+2. **Text Preprocessing:** Cleans and prepares resume and job description text.
+3. **TF-IDF Similarity:** Converts text into numerical vectors and calculates cosine similarity.
+4. **Word Embeddings:** Uses spaCy word vectors to represent and compare text.
+5. **SBERT Similarity:** Uses the `all-MiniLM-L6-v2` model to generate sentence embeddings and calculate semantic similarity.
+6. **Requirement-Level Analysis:** Compares individual job requirements with resume sentences and identifies supporting evidence.
+7. **Multi-Job Comparison:** Compares one resume against multiple job descriptions and displays model-wise scores and rankings.
 
-## 5. Technologies Used
+## 4. Technologies Used
 
 | Category | Technologies |
 |---|---|
 | Programming Language | Python |
-| Frontend and Application Framework | Streamlit |
+| Application Framework | Streamlit |
 | Data Processing | Pandas, NumPy |
 | Machine Learning | Scikit-learn |
 | NLP | spaCy |
@@ -47,22 +47,31 @@ The system follows these major stages:
 | Document Processing | PyMuPDF, python-docx |
 | Dataset Processing | PyArrow |
 
-## 6. Key Features
+## 5. Key Features
 
 - Resume upload and automatic text extraction.
-- Job description-based resume analysis.
-- Comparison using three similarity approaches.
+- Support for PDF, DOCX and TXT formats.
+- Resume analysis against job descriptions.
+- Comparison of three similarity approaches.
 - Multi-job description comparison.
 - Model-wise similarity scores and rankings.
 - Requirement-level matching and evidence identification.
-- Classification of requirements as Strong, Moderate, Weak, or Missing.
+- Classification into Strong, Moderate, Weak and Missing.
 - Interactive charts and result visualisations.
 - Downloadable analysis results in CSV format.
 
-## 7. Project Structure
+## 6. Project Structure
 
 ```text
-Resume_Job_Matching/
+Semantic-Resume-Matching/
+│
+├── screenshots/
+│   ├── dashboard.png
+│   ├── resume_analysis.png
+│   ├── requirement_analysis.png
+│   ├── job_ranking.png
+│   ├── model_comparison.png
+│   └── overall_insights.png
 │
 ├── app.py
 ├── check_datasets.py
@@ -70,103 +79,114 @@ Resume_Job_Matching/
 ├── prepare_data.py
 ├── preprocessing.py
 ├── requirement_analysis.py
-├── requirements.txt
 ├── sbert_matching.py
 ├── tfidf_matching.py
 ├── word_embeddings.py
+├── requirements.txt
 ├── README.md
 └── .gitignore
 ```
-## Application Screenshots
 
-### 1. Dashboard
+## 7. Application Screenshots
+
+### 7.1 Dashboard
+
 ![Dashboard](screenshots/dashboard.png)
 
-### 2. Resume Analysis
+### 7.2 Resume Analysis
+
 ![Resume Analysis](screenshots/resume_analysis.png)
 
-### 3. Requirement Analysis
+### 7.3 Requirement Analysis
+
 ![Requirement Analysis](screenshots/requirement_analysis.png)
 
-### 4. Job Description Ranking
-![Job Ranking](screenshots/job_ranking.png)
+### 7.4 Job Description Ranking
 
-### 5. Model Comparison
+![Job Description Ranking](screenshots/job_ranking.png)
+
+### 7.5 Model Comparison
+
 ![Model Comparison](screenshots/model_comparison.png)
 
-### 6. Overall Insights
+### 7.6 Overall Insights
+
 ![Overall Insights](screenshots/overall_insights.png)
 
 ## 8. Installation and Execution
 
 ### Prerequisites
 
-- Python 3.11 or compatible version
+- Python 3.11 or a compatible version
 - Git
 - Visual Studio Code (recommended)
 
-### Step 1: Clone the repository
+### Step 1: Clone the Repository
 
 ```bash
 git clone https://github.com/MUTHUPOORNIMAP/Semantic-Resume-Matching.git
 cd Semantic-Resume-Matching
 ```
 
-### Step 2: Create a virtual environment
+### Step 2: Create a Virtual Environment
 
 ```bash
 python -m venv venv
 ```
 
-### Step 3: Activate the environment
+### Step 3: Activate the Environment
 
 For Windows PowerShell:
 
-```powershell
+```bash
 .\venv\Scripts\Activate.ps1
 ```
 
-### Step 4: Install dependencies
+### Step 4: Install Dependencies
 
 ```bash
 pip install -r requirements.txt
 ```
 
-### Step 5: Download the spaCy language model
+### Step 5: Download the spaCy Language Model
 
 ```bash
 python -m spacy download en_core_web_md
 ```
 
-### Step 6: Run the application
+### Step 6: Run the Application
 
 ```bash
 streamlit run app.py
 ```
 
-The application will open in your browser.
+The application will open in your web browser.
 
 ## 9. Expected Output
 
-NEXUS AI provides:
+The application provides:
 
-- Similarity scores from TF-IDF, Word Embeddings, and SBERT.
+- Similarity scores from TF-IDF, Word Embeddings and SBERT.
 - Rankings of multiple job descriptions.
-- Requirement-level evidence from the uploaded resume.
+- Requirement-level matching results.
+- Supporting evidence from resume sentences.
 - Visual comparisons of matching results.
-- Downloadable result reports.
+- Downloadable analysis reports.
 
 ## 10. Research Significance
 
-This project explores the use of transformer-based semantic similarity for improving resume–job description matching. It compares traditional statistical text matching with word-vector and sentence-transformer approaches while providing requirement-level evidence to make the matching process more interpretable.
+This project explores transformer-based semantic similarity for resume–job description matching. It compares traditional TF-IDF, word-vector and sentence-transformer approaches.
+
+The requirement-level analysis also provides supporting resume evidence, making the matching results easier to understand.
 
 ## 11. Future Scope
 
 - Improve automatic job requirement extraction.
-- Evaluate the models using manually annotated datasets and ranking metrics.
-- Expand testing across different professional domains.
+- Use larger and more diverse resume datasets.
+- Fine-tune transformer models for domain-specific matching.
 - Explore cross-encoder-based reranking.
-- Develop enhanced feedback and recommendation capabilities.
+- Evaluate models using manually annotated data and ranking metrics.
+- Improve matching and recommendation capabilities.
 
 ## 12. Important Note
 
@@ -174,5 +194,4 @@ Similarity scores represent textual relevance and do not indicate a candidate's 
 
 ---
 
-**Project:** NEXUS AI  
-**Research Area:** Artificial Intelligence, Natural Language Processing and Semantic Similarity
+**Research Area:** Artificial Intelligence, Natural Language Processing and Semantic Similarity.
